@@ -1,0 +1,1 @@
+﻿curl.exe -s https://api.github.com/repos/beenishKanwal869/mcino-Introduction-to-Git-and-GitHub | Select-String '"full_name"|"fork"|"html_url"'
